@@ -8,6 +8,8 @@ I tried to do Python first and it gook me about 1.5 days to put everything toget
 * I got into a lot of weird problems because the Docker image has PYTHONPATH set and I have also done 'pip install' in my environment.
 * I started out with trying to do test data generation in Python and then sending the data to the composite operator for test.  I struggled with this and could not get it to work.  It was not clear how to interface between the Python Code and the SPL code.  I think this is going to be a challenge for any new user.  
 * The error messages from Python are very cryptic and hard to decipher what went wrong.  (e.g. the error message I got with calling 'map' function that is not a stream?) 
+   * _Some of this will be helped by creating type hints for the api so tools like pycharm will show you are using the wrong object_:
+   * https://github.com/IBMStreams/streamsx.topology/issues/1227
 * I believe you need a deep understanding in SPL and also the Python Application API for people to figure out how to do this.  (I hope the examples will help.)  I have had a hard time wrapping my head, crossing between two worlds, and keeping track of things.  My experience with Java and SPL helped.  But I haven't done this for a long time, so it took a bit of mental gymnastic to get a hang of it.  I have most trouble with SPL being such a strongly typed language, while Python is not, and understanding how the data types work when we cross boundaries.  
 * I really like how lightweight Python is.  It's a script language for driving tests that does not need any compilation, etc.
 * I also really like how the tester works and the validations. 
