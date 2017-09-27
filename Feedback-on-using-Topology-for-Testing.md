@@ -2,7 +2,8 @@ In general, I really liked the experience and think this is the right direction 
  
 **Python**
  
-* I tried to do Python first and it gook me about 1.5 days to put everything together, even with the example.  The learning curve here was huge for me.  Some of the challenges that I have run into:
+I tried to do Python first and it gook me about 1.5 days to put everything together, even with the example.  The learning curve here was huge for me.  Some of the challenges that I have run into:
+
 * I needed to set up my environment in the docker image.  Customers have to install Anaconda, do pip install or set up PYTHONPATH.  I did not run into problem here, but it is something customer has to do if they want to use Python for testing.
 * I got into a lot of weird problems because the Docker image has PYTHONPATH set and I have also done 'pip install' in my environment.
 * I started out with trying to do test data generation in Python and then sending the data to the composite operator for test.  I struggled with this and could not get it to work.  It was not clear how to interface between the Python Code and the SPL code.  I think this is going to be a challenge for any new user.  
