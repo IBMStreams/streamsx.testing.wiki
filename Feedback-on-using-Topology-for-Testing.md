@@ -15,7 +15,7 @@ I tried to do Python first and it gook me about 1.5 days to put everything toget
 * I really like how lightweight Python is.  It's a script language for driving tests that does not need any compilation, etc.
 * I also really like how the tester works and the validations. 
 * I got tripped when my test failed because the test fail fast.  The test stops as long as a failure is detected.  For example, when number of tuples do not match.  But in my application I expected a lot more tuples to go through.  As a result, the error message was confusing for me to figure out why my tests were failing.
-    * The PR below helps a little, it documents how tests fail and time out and fixes a couple of issues where a misleading error was raised when a test fails.
+    * _The PR below helps a little, it documents how tests fail and time out and fixes a couple of issues where a misleading error was raised when a test fails._
     * https://github.com/IBMStreams/streamsx.topology/pull/1255
 * I think we need Python sources that can easily read CSV data from file.  I couldn't find a built-in function from our APIs to do this and had to write my own source.  Most data scientist has large datasets that are in CSV files.  It would be great if this is provided out of the box.  
 
