@@ -18,6 +18,9 @@ I tried to do Python first and it gook me about 1.5 days to put everything toget
     * _The PR below helps a little, it documents how tests fail and time out and fixes a couple of issues where a misleading error was raised when a test fails._
     * https://github.com/IBMStreams/streamsx.topology/pull/1255
 * I think we need Python sources that can easily read CSV data from file.  I couldn't find a built-in function from our APIs to do this and had to write my own source.  Most data scientist has large datasets that are in CSV files.  It would be great if this is provided out of the box.  
+    * _That's a good use case to work through. When we have the SPL standard toolkit easily integrated into Python we will have a CSV writer/reader. It would be an interesting pattern to work through, may require some reusable SPL composites in a com.ibm.streamsx.testing toolkit to help out_.
+    * _Note any solution would have to work on Streaming Analytics service_
+    * _Might be an idea to also ensure the input can be from a URL that hosts the dataset, rather than having to bundle in with the test_
 
 **Java**
 
