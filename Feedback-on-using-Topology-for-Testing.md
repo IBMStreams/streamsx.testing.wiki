@@ -7,6 +7,7 @@ I tried to do Python first and it gook me about 1.5 days to put everything toget
 * I needed to set up my environment in the docker image.  Customers have to install Anaconda, do pip install or set up PYTHONPATH.  I did not run into problem here, but it is something customer has to do if they want to use Python for testing.
 * I got into a lot of weird problems because the Docker image has PYTHONPATH set and I have also done 'pip install' in my environment.
 * I started out with trying to do test data generation in Python and then sending the data to the composite operator for test.  I struggled with this and could not get it to work.  It was not clear how to interface between the Python Code and the SPL code.  I think this is going to be a challenge for any new user.  
+   * _This is being improved, in being able to pass SPL tuples into Python using a variety of mechanisms and also being more flexible in how Python values are converted to SPL_
 * The error messages from Python are very cryptic and hard to decipher what went wrong.  (e.g. the error message I got with calling 'map' function that is not a stream?) 
    * _Some of this will be helped by creating type hints for the api so tools like pycharm will show you are using the wrong object_:
    * https://github.com/IBMStreams/streamsx.topology/issues/1227
